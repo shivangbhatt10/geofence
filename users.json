@@ -1,0 +1,106 @@
+[
+  {
+    "id": "admin_1757443546801",
+    "name": "User admin_1757443546801",
+    "role": "admin",
+    "socketId": "3NEwSEVjfT08oFG6AAAL",
+    "connectedAt": "2025-09-09T18:45:46.803Z"
+  },
+  {
+    "id": "admin_1757445306093",
+    "name": "User admin_1757445306093",
+    "role": "admin",
+    "socketId": "p9Pm0JcQJtTlXB7lAAAB",
+    "connectedAt": "2025-09-09T19:15:06.101Z"
+  },
+  {
+    "id": "demo_user",
+    "name": "Demo User",
+    "role": "user",
+    "connectedAt": "2025-09-09T20:00:00.000Z",
+    "lastLocation": {
+      "userId": "demo_user",
+      "lat": 19.072615621074306,
+      "lng": 72.90062331608857,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T20:08:10.974Z"
+    },
+    "lastSeen": "2025-09-09T20:08:10.975Z"
+  },
+  {
+    "id": "john_doe",
+    "name": "John Doe",
+    "role": "user",
+    "connectedAt": "2025-09-09T20:00:00.000Z"
+  },
+  {
+    "id": "admin_1757447853271",
+    "name": "User admin_1757447853271",
+    "role": "admin",
+    "socketId": "Qa_XHBiAGCVlgfAsAAAD",
+    "connectedAt": "2025-09-09T19:57:33.273Z"
+  },
+  {
+    "id": "admin_1757449508267",
+    "name": "User admin_1757449508267",
+    "role": "admin",
+    "socketId": "t0LMmVG6Vr3LNhEyAAAB",
+    "connectedAt": "2025-09-09T20:25:08.268Z"
+  },
+  {
+    "id": "admin_1757450541234",
+    "name": "User admin_1757450541234",
+    "role": "admin",
+    "socketId": "stKAScf3hE8kJfswAAAB",
+    "connectedAt": "2025-09-09T20:42:21.235Z"
+  },
+  {
+    "id": "admin_1757451091221",
+    "name": "User admin_1757451091221",
+    "role": "admin",
+    "socketId": "6jKw-pamAJPR879eAAAB",
+    "connectedAt": "2025-09-09T20:51:31.222Z"
+  },
+  {
+    "id": "admin_1757451516695",
+    "name": "User admin_1757451516695",
+    "role": "admin",
+    "socketId": "gH-p1BPMGeLxqHJlAAAF",
+    "connectedAt": "2025-09-09T20:58:36.696Z"
+  },
+  {
+    "id": "admin_1757451789204",
+    "name": "User admin_1757451789204",
+    "role": "admin",
+    "socketId": "aaMDtKG0SVMFkREIAAAB",
+    "connectedAt": "2025-09-09T21:03:09.207Z"
+  },
+  {
+    "id": "admin_1757451790184",
+    "name": "User admin_1757451790184",
+    "role": "admin",
+    "socketId": "Ns06v-ujPQlpQWc1AAAD",
+    "connectedAt": "2025-09-09T21:03:10.186Z"
+  },
+  {
+    "id": "admin_1757452160176",
+    "name": "User admin_1757452160176",
+    "role": "admin",
+    "socketId": "d9RCYW0kdIBL4_y1AAAF",
+    "connectedAt": "2025-09-09T21:09:20.178Z"
+  },
+  {
+    "id": "admin_1757452161170",
+    "name": "User admin_1757452161170",
+    "role": "admin",
+    "socketId": "Hslaj8KK5sKM775xAAAH",
+    "connectedAt": "2025-09-09T21:09:21.171Z"
+  },
+  {
+    "id": "admin_1757453239981",
+    "name": "User admin_1757453239981",
+    "role": "admin",
+    "socketId": "ofM5Fo7A2hrgCsyLAAAB",
+    "connectedAt": "2025-09-09T21:27:19.985Z"
+  }
+]

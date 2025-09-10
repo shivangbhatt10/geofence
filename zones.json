@@ -1,0 +1,120 @@
+[
+  {
+    "name": "hackathon area",
+    "type": "safe",
+    "description": "",
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.900188,
+              19.072319
+            ],
+            [
+              72.900108,
+              19.072466
+            ],
+            [
+              72.900424,
+              19.072628
+            ],
+            [
+              72.900639,
+              19.072542
+            ],
+            [
+              72.900188,
+              19.072319
+            ]
+          ]
+        ]
+      }
+    },
+    "id": "1757445447417",
+    "createdAt": "2025-09-09T19:17:27.417Z"
+  },
+  {
+    "name": "canteen ",
+    "type": "danger",
+    "description": "don't go if closed",
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.900091,
+              19.073206
+            ],
+            [
+              72.899963,
+              19.0731
+            ],
+            [
+              72.900081,
+              19.072988
+            ],
+            [
+              72.900306,
+              19.072988
+            ],
+            [
+              72.900322,
+              19.07315
+            ],
+            [
+              72.900091,
+              19.073206
+            ]
+          ]
+        ]
+      }
+    },
+    "id": "1757445542017",
+    "createdAt": "2025-09-09T19:19:02.017Z"
+  },
+  {
+    "name": "LAB area",
+    "type": "restricted",
+    "description": "do no enter without permission",
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.900687,
+              19.072755
+            ],
+            [
+              72.900714,
+              19.072643
+            ],
+            [
+              72.900821,
+              19.072648
+            ],
+            [
+              72.900832,
+              19.072765
+            ],
+            [
+              72.900687,
+              19.072755
+            ]
+          ]
+        ]
+      }
+    },
+    "id": "1757448000557",
+    "createdAt": "2025-09-09T20:00:00.557Z"
+  }
+]

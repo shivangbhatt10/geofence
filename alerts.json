@@ -1,0 +1,262 @@
+[
+  {
+    "type": "entry",
+    "userId": "demo_user",
+    "zone": {
+      "name": "hackathon area",
+      "type": "safe",
+      "description": "",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                72.900188,
+                19.072319
+              ],
+              [
+                72.900108,
+                19.072466
+              ],
+              [
+                72.900424,
+                19.072628
+              ],
+              [
+                72.900639,
+                19.072542
+              ],
+              [
+                72.900188,
+                19.072319
+              ]
+            ]
+          ]
+        }
+      },
+      "id": "1757445447417",
+      "createdAt": "2025-09-09T19:17:27.417Z"
+    },
+    "location": {
+      "userId": "demo_user",
+      "lat": 19.072532488630852,
+      "lng": 72.90058487492954,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T19:33:02.163Z"
+    },
+    "timestamp": "2025-09-09T19:33:02.166Z",
+    "severity": "medium",
+    "id": "1757446382166"
+  },
+  {
+    "type": "entry",
+    "userId": "demo_user",
+    "zone": {
+      "name": "hackathon area",
+      "type": "safe",
+      "description": "",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                72.900188,
+                19.072319
+              ],
+              [
+                72.900108,
+                19.072466
+              ],
+              [
+                72.900424,
+                19.072628
+              ],
+              [
+                72.900639,
+                19.072542
+              ],
+              [
+                72.900188,
+                19.072319
+              ]
+            ]
+          ]
+        }
+      },
+      "id": "1757445447417",
+      "createdAt": "2025-09-09T19:17:27.417Z"
+    },
+    "location": {
+      "userId": "demo_user",
+      "lat": 19.072505409060998,
+      "lng": 72.90054397110582,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T19:58:15.680Z"
+    },
+    "timestamp": "2025-09-09T19:58:15.683Z",
+    "severity": "medium",
+    "id": "1757447895684"
+  },
+  {
+    "type": "exit",
+    "userId": "demo_user",
+    "zone": {
+      "name": "hackathon area",
+      "type": "safe",
+      "description": "",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                72.900188,
+                19.072319
+              ],
+              [
+                72.900108,
+                19.072466
+              ],
+              [
+                72.900424,
+                19.072628
+              ],
+              [
+                72.900639,
+                19.072542
+              ],
+              [
+                72.900188,
+                19.072319
+              ]
+            ]
+          ]
+        }
+      },
+      "id": "1757445447417",
+      "createdAt": "2025-09-09T19:17:27.417Z"
+    },
+    "location": {
+      "userId": "demo_user",
+      "lat": 19.072582499629036,
+      "lng": 72.90055761518123,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T20:00:31.260Z"
+    },
+    "timestamp": "2025-09-09T20:00:31.260Z",
+    "severity": "low",
+    "id": "1757448031262"
+  },
+  {
+    "type": "entry",
+    "userId": "demo_user",
+    "zone": {
+      "name": "hackathon area",
+      "type": "safe",
+      "description": "",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                72.900188,
+                19.072319
+              ],
+              [
+                72.900108,
+                19.072466
+              ],
+              [
+                72.900424,
+                19.072628
+              ],
+              [
+                72.900639,
+                19.072542
+              ],
+              [
+                72.900188,
+                19.072319
+              ]
+            ]
+          ]
+        }
+      },
+      "id": "1757445447417",
+      "createdAt": "2025-09-09T19:17:27.417Z"
+    },
+    "location": {
+      "userId": "demo_user",
+      "lat": 19.072536185858723,
+      "lng": 72.90058862494942,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T20:04:53.765Z"
+    },
+    "timestamp": "2025-09-09T20:04:53.768Z",
+    "severity": "medium",
+    "id": "1757448293769"
+  },
+  {
+    "type": "exit",
+    "userId": "demo_user",
+    "zone": {
+      "name": "hackathon area",
+      "type": "safe",
+      "description": "",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                72.900188,
+                19.072319
+              ],
+              [
+                72.900108,
+                19.072466
+              ],
+              [
+                72.900424,
+                19.072628
+              ],
+              [
+                72.900639,
+                19.072542
+              ],
+              [
+                72.900188,
+                19.072319
+              ]
+            ]
+          ]
+        }
+      },
+      "id": "1757445447417",
+      "createdAt": "2025-09-09T19:17:27.417Z"
+    },
+    "location": {
+      "userId": "demo_user",
+      "lat": 19.072615744786884,
+      "lng": 72.90062343174694,
+      "accuracy": 35,
+      "timestamp": "2025-09-09T20:07:45.574Z"
+    },
+    "timestamp": "2025-09-09T20:07:45.575Z",
+    "severity": "low",
+    "id": "1757448465575"
+  }
+]
